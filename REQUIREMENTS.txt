@@ -1,0 +1,8 @@
+Requirements
+•	C++17 compiler
+•	OpenCV 4
+•	A folder named pgmmod containing labelled PGM slices named like:
+v1_0600.pgm
+v1_0601.pgm
+v1_0602.pgm
+...
